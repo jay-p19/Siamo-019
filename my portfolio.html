@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joshua Siamo - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- WATERMARK -->
+<div class="watermark">JOSHUA SIAMO</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="navbar-container">
+        <div class="logo"><i class="fas fa-code"></i> JS</div>
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+            <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+            <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+            <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+            <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+            <button class="theme-toggle" id="themeToggle" title="Toggle Dark/Light Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</nav>
+
+<!-- HEADER -->
+<header class="hero" id="home">
+    <div class="hero-content">
+        <div class="profile-container">
+            <img src="c:\Users\STUDENT\Downloads\WhatsApp Image 2026-06-08 at 11.03.22.jpeg" class="profile" alt="Profile Picture">
+            <div class="status-indicator"></div>
+        </div>
+        <h1 class="gradient-text hero-title">Joshua Siamo</h1>
+        <p class="subtitle"><span class="typing-text"></span></p>
+        <div class="cta-buttons">
+            <button class="btn btn-primary" onclick="document.querySelector('#projects').scrollIntoView({behavior: 'smooth'})">View My Work</button>
+            <button class="btn btn-secondary" onclick="document.querySelector('#contact').scrollIntoView({behavior: 'smooth'})">Get In Touch</button>
+        </div>
+        <div class="scroll-indicator">
+            <svg class="mouse" width="26" height="40" viewBox="0 0 26 40">
+                <path d="M13,0C5.8,0,0,5.8,0,13v14c0,7.2,5.8,13,13,13s13-5.8,13-13V13C26,5.8,20.2,0,13,0z M13,38 c-6.6,0-12-5.4-12-12V13c0-6.6,5.4-12,12-12c6.6,0,12,5.4,12,12v13C25,32.6,19.6,38,13,38z"/>
+                <path d="M13,10c-0.6,0-1,0.4-1,1v8c0,0.6,0.4,1,1,1s1-0.4,1-1v-8C14,10.4,13.6,10,13,10z"/>
+            </svg>
+        </div>
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section class="card" id="about" data-animation="fade-up">
+    <h2>About Me</h2>
+    <p>
+        I'm an IT student passionate about building robust networking infrastructure and developing innovative software solutions. With a strong foundation in both networking principles and software development, I'm committed to solving complex technical challenges.
+    </p>
+    <div class="stats">
+        <div class="stat-item">
+            <h3 class="stat-number">5+</h3>
+            <p>Projects Completed</p>
+        </div>
+        <div class="stat-item">
+            <h3 class="stat-number">3+</h3>
+            <p>Years Learning</p>
+        </div>
+        <div class="stat-item">
+            <h3 class="stat-number">100%</h3>
+            <p>Dedication</p>
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="card" data-animation="fade-up">
+    <h2>📚 Education</h2>
+    <div class="timeline">
+        <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+                <h3>Diploma in Information Technology</h3>
+                <p class="timeline-date">Currently Pursuing</p>
+                <p>Rongo University</p>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+                <h3>Certificate in Information Technology</h3>
+                <p class="timeline-date">Completed</p>
+                <p>Thika Technical Training Institute</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="card" id="experience" data-animation="fade-up">
+    <h2>💼 Professional Experience</h2>
+    <div class="experience-container">
+        <div class="experience-item">
+            <div class="experience-header">
+                <h3>IT Support Technician</h3>
+                <span class="experience-date">2024 - Present</span>
+            </div>
+            <p class="experience-company">Technical Solutions Ltd</p>
+            <ul class="experience-list">
+                <li>Provided technical support and troubleshooting for network infrastructure</li>
+                <li>Configured and maintained networking equipment</li>
+                <li>Documented system configurations and procedures</li>
+            </ul>
+        </div>
+        <div class="experience-item">
+            <div class="experience-header">
+                <h3>Network Administration Intern</h3>
+                <span class="experience-date">2023 - 2024</span>
+            </div>
+            <p class="experience-company">Rongo University IT Department</p>
+            <ul class="experience-list">
+                <li>Assisted in maintaining university network infrastructure</li>
+                <li>Performed routine network monitoring and maintenance</li>
+                <li>Supported deployment of new networking solutions</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section class="card" data-animation="fade-up">
+    <h2>🛠️ Technical Skills</h2>
+    <div class="skills-container">
+        <div class="skill-category">
+            <h3>Networking</h3>
+            <div class="skill-bar">
+                <div class="skill-progress" style="width: 85%">85%</div>
+            </div>
+            <p class="skill-list">TCP/IP • Routing • Switching • CCNA Basics</p>
+        </div>
+        <div class="skill-category">
+            <h3>Software Development</h3>
+            <div class="skill-bar">
+                <div class="skill-progress" style="width: 75%">75%</div>
+            </div>
+            <p class="skill-list">HTML/CSS • JavaScript • Python • SQL</p>
+        </div>
+        <div class="skill-category">
+            <h3>System Administration</h3>
+            <div class="skill-bar">
+                <div class="skill-progress" style="width: 80%">80%</div>
+            </div>
+            <p class="skill-list">Windows/Linux • Network Configuration • Troubleshooting</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="card" id="projects" data-animation="fade-up">
+    <h2>💼 Projects</h2>
+    <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="networking">Networking</button>
+        <button class="filter-btn" data-filter="web-dev">Web Dev</button>
+        <button class="filter-btn" data-filter="scripting">Scripting</button>
+    </div>
+    <div class="projects-grid">
+        <div class="project-card" data-category="networking">
+            <div class="project-overlay"></div>
+            <div class="project-icon">🌐</div>
+            <h3>Network Design Project</h3>
+            <p>Designed and implemented a secure network infrastructure for a small organization with VLANs and security protocols.</p>
+            <div class="project-footer">
+                <span class="project-tag">Networking</span>
+                <a href="#" class="project-link">Learn More →</a>
+            </div>
+        </div>
+        <div class="project-card" data-category="web-dev">
+            <div class="project-overlay"></div>
+            <div class="project-icon">💻</div>
+            <h3>Portfolio Website</h3>
+            <p>Built a responsive portfolio website with modern animations and interactive features using HTML, CSS, and JavaScript.</p>
+            <div class="project-footer">
+                <span class="project-tag">Web Dev</span>
+                <a href="#" class="project-link">Learn More →</a>
+            </div>
+        </div>
+        <div class="project-card" data-category="scripting">
+            <div class="project-overlay"></div>
+            <div class="project-icon">🔧</div>
+            <h3>System Admin Tools</h3>
+            <p>Created automation scripts for system administration tasks and network monitoring using Python and bash.</p>
+            <div class="project-footer">
+                <span class="project-tag">Scripting</span>
+                <a href="#" class="project-link">Learn More →</a>
+            </div>
+        </div>
+        <div class="project-card" data-category="web-dev">
+            <div class="project-overlay"></div>
+            <div class="project-icon">🎨</div>
+            <h3>E-Commerce Platform</h3>
+            <p>Developed a full-featured e-commerce platform with payment integration and inventory management system.</p>
+            <div class="project-footer">
+                <span class="project-tag">Web Dev</span>
+                <a href="#" class="project-link">Learn More →</a>
+            </div>
+        </div>
+        <div class="project-card" data-category="networking">
+            <div class="project-overlay"></div>
+            <div class="project-icon">🔐</div>
+            <h3>Security Infrastructure</h3>
+            <p>Implemented a comprehensive cybersecurity infrastructure with firewalls, VPNs, and intrusion detection systems.</p>
+            <div class="project-footer">
+                <span class="project-tag">Networking</span>
+                <a href="#" class="project-link">Learn More →</a>
+            </div>
+        </div>
+        <div class="project-card" data-category="scripting">
+            <div class="project-overlay"></div>
+            <div class="project-icon">⚙️</div>
+            <h3>Automation Suite</h3>
+            <p>Created a comprehensive automation suite for cloud infrastructure management and CI/CD pipelines.</p>
+            <div class="project-footer">
+                <span class="project-tag">Scripting</span>
+                <a href="#" class="project-link">Learn More →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SCROLL TO TOP BUTTON -->
+<button class=\"scroll-to-top\" id=\"scrollToTop\" title=\"Back to Top\">
+    <i class=\"fas fa-arrow-up\"></i>
+</button>
+
+<!-- CONTACT -->
+<section class="card" id="contact" data-animation="fade-up">
+    <h2>📞 Get In Touch</h2>
+    <div class="contact-container">
+        <div class="contact-info">
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                    <h3>Phone</h3>
+                    <p><a href="tel:+254705334315">+254 705 334 315</a></p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:joshuayeile3@email.com">joshuayeile3@email.com</a></p>
+                </div>
+            </div>
+        </div>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="4" required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+    </div>
+    <div class="social-links">
+        <a href="https://www.linkedin.com/in/joshua-yeile-50b537268?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-icon" title="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="#" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" class="social-icon" title="Twitter"><i class="fab fa-twitter"></i></a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Joshua Siamo. All rights reserved. 💚 </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

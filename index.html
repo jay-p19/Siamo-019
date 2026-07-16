@@ -1,0 +1,331 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joshua Siamo - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+<div class="watermark" aria-hidden="true">JOSHUA SIAMO</div>
+
+<NAVBAR >
+<nav class="navbar">
+    <div class="navbar-container">
+        <div class="logo"><i class="fas fa-code" aria-hidden="true"></i> JS</div>
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+            <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+            <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+            <li><a href="#certificates" class="nav-link" data-section="certificates">Certificates</a></li>
+            <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+            <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+            <button class="theme-toggle" id="themeToggle" title="Toggle dark/light theme" aria-label="Toggle dark mode">
+                <i class="fas fa-moon" aria-hidden="true"></i>
+            </button>
+        </div>
+        <div class="hamburger" aria-label="Open navigation menu" role="button" tabindex="0">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</nav>
+
+
+<header class="hero" id="home">
+    <div class="hero-content">
+        <div class="profile-container">
+            <img src="profile.jpeg" class="profile" alt="Joshua Siamo profile picture">
+            <div class="status-indicator" aria-hidden="true"></div>
+        </div>
+        <h1 class="gradient-text hero-title">Joshua Siamo</h1>
+        <p class="subtitle"><span class="typing-text"></span></p>
+        <p class="hero-intro">I build dependable IT solutions with a strong focus on networking, system support, and practical software development.</p>
+        <div class="cta-buttons">
+            <button class="btn btn-primary" type="button" onclick="document.querySelector('#projects').scrollIntoView({behavior: 'smooth'})">Explore Projects</button>
+            <a class="btn btn-secondary" href="CURRICULUM VITAE.docx" download>Download CV</a>
+        </div>
+    </div>
+</header>
+
+
+<section class="card" id="about" data-animation="fade-up">
+    <h2>About Me</h2>
+    <p>
+        I am an IT student with a growing professional foundation in networking, system support, and software development. My focus is on building practical, reliable, and secure digital solutions while continuously strengthening my technical and problem-solving skills.
+    </p>
+    <div class="stats">
+        <div class="stat-item">
+            <h3 class="stat-number">6</h3>
+            <p>Completed Projects</p>
+        </div>
+        <div class="stat-item">
+            <h3 class="stat-number">3</h3>
+            <p>Years of Growth</p>
+        </div>
+        <div class="stat-item">
+            <h3 class="stat-number">100</h3>
+            <p>Commitment to Excellence</p>
+        </div>
+    </div>
+    <div class="highlights-grid">
+        <div class="highlight-card">
+            <div class="highlight-icon">🔧</div>
+            <h3>Reliable Technical Support</h3>
+            <p>Focused on troubleshooting, configuration, and delivering efficient solutions.</p>
+        </div>
+        <div class="highlight-card">
+            <div class="highlight-icon">🌐</div>
+            <h3>Networking Foundations</h3>
+            <p>Developing solid knowledge in networking, system administration, and infrastructure.</p>
+        </div>
+        <div class="highlight-card">
+            <div class="highlight-icon">💡</div>
+            <h3>Growth-Oriented Mindset</h3>
+            <p>Constantly learning, adapting, and applying new skills in real-world contexts.</p>
+        </div>
+    </div>
+</section>
+
+<section class="card" data-animation="fade-up">
+    <h2>📚 Education</h2>
+    <div class="timeline">
+        <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+                <h3>Diploma in Information Technology</h3>
+                <p class="timeline-date">Currently Pursuing</p>
+                <p>Rongo University</p>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+                <h3>Certificate in Information Technology</h3>
+                <p class="timeline-date">Completed</p>
+                <p>Thika Technical Training Institute</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="card" id="experience" data-animation="fade-up">
+    <h2>💼 Professional Experience</h2>
+    <div class="experience-container">
+        <div class="experience-item">
+            <div class="experience-header">
+                <h3>IT Support Technician</h3>
+                <span class="experience-date">2024 - Present</span>
+            </div>
+            <p class="experience-company">Technical Solutions Ltd</p>
+            <ul class="experience-list">
+                <li>Provided technical support and troubleshooting for network infrastructure</li>
+                <li>Configured and maintained networking equipment</li>
+                <li>Documented system configurations and procedures</li>
+            </ul>
+        </div>
+        <div class="experience-item">
+            <div class="experience-header">
+                <h3>Network Administration Intern</h3>
+                <span class="experience-date">2023 - 2024</span>
+            </div>
+            <p class="experience-company">Rongo University IT Department</p>
+            <ul class="experience-list">
+                <li>Assisted in maintaining university network infrastructure</li>
+                <li>Performed routine network monitoring and maintenance</li>
+                <li>Supported deployment of new networking solutions</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+
+<section class="card" id="skills" data-animation="fade-up">
+    <h2>🛠️ Technical Skills</h2>
+    <div class="skills-container">
+        <div class="skill-category">
+            <h3>Networking</h3>
+            <div class="skill-bar"><div class="skill-progress" style="width: 85%">85%</div></div>
+            <p class="skill-list">TCP/IP • Routing • Switching • CCNA Basics</p>
+        </div>
+        <div class="skill-category">
+            <h3>Software Development</h3>
+            <div class="skill-bar"><div class="skill-progress" style="width: 75%">75%</div></div>
+            <p class="skill-list">HTML/CSS • JavaScript • Python • SQL</p>
+        </div>
+        <div class="skill-category">
+            <h3>System Administration</h3>
+            <div class="skill-bar"><div class="skill-progress" style="width: 80%">80%</div></div>
+            <p class="skill-list">Windows/Linux • Network Configuration • Troubleshooting</p>
+        </div>
+    </div>
+</section>
+
+<section class="card" id="certificates" data-animation="fade-up">
+    <h2>🏅 Certificates</h2>
+    <p>These certifications demonstrate my continued development in core IT areas such as hardware, AI, operating systems, and customer support.</p>
+    <div class="certificates-grid">
+        <a class="certificate-card" href="certificates/Computer_Hardware_Basics_certificate_joshuayeile3-gmail-com_b417c059-0933-45ab-992b-c0eeed00521d.pdf" target="_blank" rel="noreferrer">
+            <div class="certificate-icon">💻</div>
+            <h3>Computer Hardware Basics</h3>
+            <p>Foundations of computer hardware, components, and troubleshooting.</p>
+            <span class="certificate-link">View Certificate →</span>
+        </a>
+        <a class="certificate-card" href="certificates/Introduction_to_Modern_AI_certificate_joshuayeile3-gmail-com_b639807e-76bd-44e5-b046-bf47eb2d3b11.pdf" target="_blank" rel="noreferrer">
+            <div class="certificate-icon">🤖</div>
+            <h3>Introduction to Modern AI</h3>
+            <p>Core concepts of modern AI tools, applications, and responsible use.</p>
+            <span class="certificate-link">View Certificate →</span>
+        </a>
+        <a class="certificate-card" href="certificates/IT_Customer_Support_Basics_certificate_joshuayeile3-gmail-com_e74cf88a-3136-4657-a33f-f86f3bdc1ebc.pdf" target="_blank" rel="noreferrer">
+            <div class="certificate-icon">🎧</div>
+            <h3>IT Customer Support Basics</h3>
+            <p>Practical skills for supporting users, resolving issues, and communication.</p>
+            <span class="certificate-link">View Certificate →</span>
+        </a>
+        <a class="certificate-card" href="certificates/Operating_Systems_Basics_certificate_joshuayeile3-gmail-com_9e764b90-dce0-48a4-82b7-46841c574930.pdf" target="_blank" rel="noreferrer">
+            <div class="certificate-icon">🖥️</div>
+            <h3>Operating Systems Basics</h3>
+            <p>Understanding OS concepts, navigation, and everyday system tasks.</p>
+            <span class="certificate-link">View Certificate →</span>
+        </a>
+    </div>
+</section>
+
+<section class="card" id="projects" data-animation="fade-up">
+    <h2>💼 Projects</h2>
+    <div class="projects-filter" role="tablist" aria-label="Project categories">
+        <button class="filter-btn active" data-filter="all" type="button">All</button>
+        <button class="filter-btn" data-filter="networking" type="button">Networking</button>
+        <button class="filter-btn" data-filter="web-dev" type="button">Web Dev</button>
+        <button class="filter-btn" data-filter="scripting" type="button">Scripting</button>
+    </div>
+    <div class="projects-grid">
+        <div class="project-card" data-category="networking">
+            <div class="project-icon">🌐</div>
+            <h3>Network Design Project</h3>
+            <p>Designed and implemented a secure network infrastructure for a small organization with VLANs and security protocols.</p>
+            <div class="project-footer">
+                <span class="project-tag">Networking</span>
+                <a href="#" class="project-link">Learn More →</a>
+            </div>
+        </div>
+        <div class="project-card" data-category="web-dev">
+            <div class="project-icon">💻</div>
+            <h3>Portfolio Website</h3>
+            <p>Built a responsive portfolio website with modern animations and interactive features using HTML, CSS, and JavaScript.</p>
+            <div class="project-footer">
+                <span class="project-tag">Web Dev</span>
+                <a href="#" class="project-link">Learn More →</a>
+            </div>
+        </div>
+        <div class="project-card" data-category="scripting">
+            <div class="project-icon">🔧</div>
+            <h3>System Admin Tools</h3>
+            <p>Created automation scripts for system administration tasks and network monitoring using Python and bash.</p>
+            <div class="project-footer">
+                <span class="project-tag">Scripting</span>
+                <a href="#" class="project-link">Learn More →</a>
+            </div>
+        </div>
+        <div class="project-card" data-category="web-dev">
+            <div class="project-icon">🎨</div>
+            <h3>E-Commerce Platform</h3>
+            <p>Developed a full-featured e-commerce platform with payment integration and inventory management system.</p>
+            <div class="project-footer">
+                <span class="project-tag">Web Dev</span>
+                <a href="#" class="project-link">Learn More →</a>
+            </div>
+        </div>
+        <div class="project-card" data-category="networking">
+            <div class="project-icon">🔐</div>
+            <h3>Security Infrastructure</h3>
+            <p>Implemented a comprehensive cybersecurity infrastructure with firewalls, VPNs, and intrusion detection systems.</p>
+            <div class="project-footer">
+                <span class="project-tag">Networking</span>
+                <a href="#" class="project-link">Learn More →</a>
+            </div>
+        </div>
+        <div class="project-card" data-category="scripting">
+            <div class="project-icon">⚙️</div>
+            <h3>Automation Suite</h3>
+            <p>Created a comprehensive automation suite for cloud infrastructure management and CI/CD pipelines.</p>
+            <div class="project-footer">
+                <span class="project-tag">Scripting</span>
+                <a href="#" class="project-link">Learn More →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="card" id="contact" data-animation="fade-up">
+    <h2>📞 Get In Touch</h2>
+    <div class="contact-container">
+        <div class="contact-info">
+            <div class="contact-item">
+                <i class="fas fa-phone" aria-hidden="true"></i>
+                <div>
+                    <h3>Phone</h3>
+                    <p><a href="tel:+254705334315">+254 705 334 315</a></p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                <div>
+                    <h3>WhatsApp</h3>
+                    <p><a href="https://wa.me/254705334315?text=Hello,%20I%20found%20your%20portfolio." target="_blank" rel="noreferrer">Contact Me on WhatsApp</a></p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+                <div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:joshuayeile3@email.com">joshuayeile3@email.com</a></p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                <div>
+                    <h3>Location</h3>
+                    <p>Nairobi, Kenya</p>
+                </div>
+            </div>
+        </div>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+    </div>
+    <div class="cv-download">
+        <a href="CURRICULUM VITAE.docx" class="btn btn-secondary" download>Download My CV</a>
+    </div>
+    <div class="social-links" aria-label="Social profiles">
+        <a href="https://www.linkedin.com/in/joshua-yeile-50b537268" class="social-icon" title="LinkedIn" target="_blank" rel="noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+        <a href="https://github.com/jay-p19" class="social-icon" title="GitHub" target="_blank" rel="noreferrer"><i class="fab fa-github" aria-hidden="true"></i></a>
+        <a href="https://x.com/Jay001Ke" class="social-icon" title="Twitter" target="_blank" rel="noreferrer"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+    </div>
+</section>
+
+
+<button class="scroll-to-top" id="scrollToTop" title="Back to Top" aria-label="Scroll back to top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+
+<footer>
+    <p>© 2026 Joshua Siamo. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
