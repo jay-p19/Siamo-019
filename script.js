@@ -221,33 +221,18 @@ if (scrollToTopBtn) {
 }
 
 if (contactForm) {
-    contactForm.addEventListener('submit', (event) => {
-        event.preventDefault();
-
-        const nameInput = contactForm.querySelector('input[type="text"]');
-        const emailInput = contactForm.querySelector('input[type="email"]');
-        const messageInput = contactForm.querySelector('textarea');
+    contactForm.addEventListener('submit', () => {
         const submitBtn = contactForm.querySelector('button[type="submit"]');
-
-        const formData = {
-            name: nameInput?.value || '',
-            email: emailInput?.value || '',
-            message: messageInput?.value || ''
-        };
-
-        console.log('📧 Form Data:', formData);
 
         if (submitBtn) {
             const originalText = submitBtn.textContent;
-            submitBtn.textContent = '✓ Sent!';
+            submitBtn.textContent = 'Sending...';
             submitBtn.disabled = true;
 
             setTimeout(() => {
-                showNotification('✅ Message sent successfully! I\'ll get back to you soon.');
-                contactForm.reset();
                 submitBtn.textContent = originalText;
                 submitBtn.disabled = false;
-            }, 600);
+            }, 4000);
         }
     });
 }
