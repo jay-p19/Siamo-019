@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10243a">
+    <title>Joshua Siamo Ole Yiaile | CV</title>
+    <style>
+        :root {
+            color-scheme: light;
+            font-family: "Segoe UI", Arial, sans-serif;
+            color: #172033;
+            background: #eef2f7;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            padding: 40px 18px;
+            line-height: 1.6;
+        }
+
+        main {
+            width: min(850px, 100%);
+            margin: 0 auto;
+            padding: clamp(26px, 6vw, 64px);
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 18px;
+            box-shadow: 0 18px 55px rgb(15 23 42 / 10%);
+        }
+
+        header { padding-bottom: 24px; border-bottom: 2px solid #dbeafe; }
+        .eyebrow { margin: 0 0 8px; color: #2563eb; font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+        h1 { margin: 0; color: #0f172a; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; }
+        .contact { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 18px 0 0; color: #475569; font-size: .94rem; }
+        a { color: #1d4ed8; text-decoration: none; overflow-wrap: anywhere; }
+        a:hover { text-decoration: underline; }
+        section { margin-top: 28px; }
+        h2 { margin: 0 0 12px; color: #1d4ed8; font-size: 1rem; letter-spacing: .09em; text-transform: uppercase; }
+        h3 { margin: 0; color: #0f172a; font-size: 1.05rem; }
+        p { margin: 0; }
+        .entry + .entry { margin-top: 18px; }
+        .institution { color: #475569; }
+        .date { color: #64748b; font-size: .92rem; }
+        ul { margin: 8px 0 0; padding-left: 21px; }
+        li { margin: 4px 0; padding-left: 3px; }
+        .skills-list { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px 24px; padding: 0; }
+        .skills-list li::before { content: "• "; color: #2563eb; font-weight: 700; }
+        .actions { display: flex; justify-content: center; gap: 12px; margin: 24px auto 0; }
+        .actions a, .actions button { padding: 10px 16px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #1e293b; font: inherit; cursor: pointer; }
+        .actions .primary { border-color: #1d4ed8; background: #1d4ed8; color: #fff; }
+        body { background: radial-gradient(circle at 12% 5%, #dce8f1 0, transparent 30%), #edf2f6; color: #263648; }
+        main { width: min(940px, 100%); padding: 0 clamp(26px, 6vw, 66px) 48px; border-color: #d7e1e9; border-radius: 16px; box-shadow: 0 24px 70px rgb(16 36 58 / 14%); }
+        header { position: relative; margin: 0 calc(clamp(26px, 6vw, 66px) * -1) 34px; padding: 42px clamp(26px, 6vw, 66px) 30px; border: 0; background: linear-gradient(125deg, #10243a, #1d4660); color: #fff; }
+        .eyebrow { color: #7dd3d7; }
+        h1 { color: #fff; font-size: clamp(2.2rem, 6vw, 3.2rem); letter-spacing: -.04em; }
+        .role { margin-top: 10px; color: #d2e3ed; font-size: 1.08rem; }
+        .contact { color: #e2edf3; font-size: .9rem; }
+        .contact a { color: inherit; }
+        section { margin-top: 25px; padding: 0 0 22px 18px; border-bottom: 1px solid #e6edf2; border-left: 3px solid #4da6ad; }
+        section:last-child { border-bottom: 0; }
+        h2 { color: #16344d; font-size: .92rem; letter-spacing: .12em; }
+        h3 { color: #20394f; }
+        .institution { color: #42566a; }
+        .date { color: #176b87; font-weight: 600; }
+        li { margin: 6px 0; color: #435368; }
+        .skills-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 24px; padding: 0; list-style: none; }
+        .skills-list li::before { content: "• "; color: #26818b; font-weight: 700; }
+        .actions .primary { border-color: #10243a; background: #10243a; }
+        .actions .primary:hover { background: #1d4660; }
+        @media (max-width: 560px) {
+            body { padding: 14px 10px; }
+            main { padding: 0 22px 28px; border-radius: 12px; }
+            header { margin: 0 -22px 26px; padding: 30px 22px 24px; }
+            .skills-list { grid-template-columns: 1fr; }
+        }
+        @media print {
+            :root { background: #fff; }
+            body { padding: 0; background: #fff; }
+            main { width: 100%; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
+            header { margin: 0 0 22px; padding: 24px 28px; }
+            .actions { display: none; }
+            a { color: inherit; }
+            section, .entry { break-inside: avoid; }
+            section { padding-bottom: 14px; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <p class="eyebrow">Curriculum Vitae</p>
+            <h1>Joshua Siamo Ole Yiaile</h1>
+            <p class="role">Information &amp; Communication Technology Student · IT Support</p>
+            <p class="contact">
+                <span>Phone: <a href="tel:+254705334315">+254 705 334 315</a></span>
+                <span>Email: <a href="mailto:joshuayeile3@gmail.com">joshuayeile3@gmail.com</a></span>
+                <span>LinkedIn: <a href="https://www.linkedin.com/in/joshua-yeile-50b537268" target="_blank" rel="noopener noreferrer">Profile</a></span>
+                <span>GitHub: <a href="https://github.com/jay-p19" target="_blank" rel="noopener noreferrer">jay-p19</a></span>
+            </p>
+        </header>
+
+        <section aria-labelledby="profile-heading">
+            <h2 id="profile-heading">Professional Profile</h2>
+            <p>ICT student with practical experience in computer setup, Windows installation, hardware maintenance, basic networking, and user support. Skilled at diagnosing common hardware and software issues, configuring devices, and creating simple web pages. Brings a service-minded approach, clear communication, and a commitment to continuous learning.</p>
+        </section>
+
+        <section aria-labelledby="education-heading">
+            <h2 id="education-heading">Education</h2>
+            <div class="entry">
+                <h3>Diploma in Information and Communication Technology (ICT)</h3>
+                <p class="institution">Rongo University, Rongo, Kenya</p>
+                <p class="date">Expected completion: December 2026</p>
+            </div>
+            <div class="entry">
+                <h3>Certificate in Information and Communication Technology (ICT)</h3>
+                <p class="institution">Thika Technical Training Institute, Thika, Kenya</p>
+                <p class="date">Completed: December 2023</p>
+            </div>
+        </section>
+
+        <section aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Technical Skills</h2>
+            <ul class="skills-list">
+                <li>Windows operating system installation and configuration</li>
+                <li>Computer formatting, partitioning, and system setup</li>
+                <li>Hardware installation, maintenance, and troubleshooting</li>
+                <li>Basic computer networking and connectivity</li>
+                <li>Microsoft Office: Word, Excel, PowerPoint, and Access</li>
+                <li>Git and GitHub</li>
+                <li>Visual Studio Code</li>
+                <li>Basic web development: HTML, CSS, and JavaScript</li>
+                <li>Internet, email, and online collaboration tools</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="experience-heading">
+            <h2 id="experience-heading">Practical IT Experience</h2>
+            <ul>
+                <li>Installed and configured Windows on desktop and laptop computers, including formatting, partitioning, and initial system setup.</li>
+                <li>Diagnosed hardware and software issues and carried out troubleshooting to restore reliable computer performance.</li>
+                <li>Installed and configured computer components, hard drives, and peripheral devices; checked systems after setup.</li>
+                <li>Updated operating systems, installed essential applications, and verified device functionality and connectivity.</li>
+                <li>Assisted with basic network setup and connectivity troubleshooting.</li>
+                <li>Built and maintained a personal portfolio with GitHub and created foundational web pages using HTML, CSS, and JavaScript.</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="soft-skills-heading">
+            <h2 id="soft-skills-heading">Soft Skills</h2>
+            <ul class="skills-list">
+                <li>Analytical and problem-solving skills</li>
+                <li>Communication and interpersonal skills</li>
+                <li>Teamwork and collaboration</li>
+                <li>Time management and organisation</li>
+                <li>Adaptability and willingness to learn</li>
+                <li>Attention to detail</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="languages-heading">
+            <h2 id="languages-heading">Languages</h2>
+            <p>English · Swahili</p>
+        </section>
+    </main>
+    <div class="actions" aria-label="CV actions">
+        <button class="primary" type="button" onclick="window.print()">Print / Save as PDF</button>
+        <a href="CURRICULUM%20VITAE.docx" download>Download Word version</a>
+    </div>
+</body>
+</html>
