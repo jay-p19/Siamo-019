@@ -211,9 +211,17 @@ filterButtons.forEach((button) => {
 });
 
 if (scrollToTopBtn) {
-    window.addEventListener('scroll', () => {
-        scrollToTopBtn.classList.toggle('show', window.pageYOffset > 300);
-    });
+    const updateScrollToTop = () => {
+        const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const scrollProgress = scrollableHeight > 0 ? (window.scrollY / scrollableHeight) * 100 : 0;
+
+        scrollToTopBtn.classList.toggle('show', window.scrollY > 300);
+        scrollToTopBtn.style.setProperty('--scroll-progress', `${scrollProgress}%`);
+    };
+
+    window.addEventListener('scroll', updateScrollToTop, { passive: true });
+    window.addEventListener('resize', updateScrollToTop);
+    updateScrollToTop();
 
     scrollToTopBtn.addEventListener('click', () => {
         window.scrollTo({ top: 0, behavior: 'smooth' });

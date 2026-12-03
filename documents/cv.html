@@ -50,6 +50,27 @@
         .skills-list li::before { content: "• "; color: #2563eb; font-weight: 700; }
         .actions { display: flex; justify-content: center; gap: 12px; margin: 24px auto 0; }
         .actions a, .actions button { padding: 10px 16px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #1e293b; font: inherit; cursor: pointer; }
+        .actions .home-button { position: relative; z-index: 0; overflow: visible; border-color: #60a5fa; background: #eff6ff; color: #155eaa; font-weight: 700; box-shadow: 0 0 0 3px rgb(59 130 246 / 10%), 0 0 16px rgb(59 130 246 / 22%); isolation: isolate; }
+        .actions .home-button::before,
+        .actions .home-button::after { position: absolute; z-index: 0; top: 50%; left: 50%; width: 8px; height: 8px; border: 1px solid #60a5fa; border-radius: 50%; background: rgb(96 165 250 / 42%); content: ""; opacity: 0; pointer-events: none; }
+        .actions .home-button > span { position: relative; z-index: 1; }
+        .actions .home-button:hover,
+        .actions .home-button:focus-visible { border-color: #60a5fa; background: #eff6ff; color: #1d4ed8; box-shadow: 0 0 18px rgb(59 130 246 / 38%); }
+        .actions .home-button:hover::before,
+        .actions .home-button:hover::after,
+        .actions .home-button:focus-visible::before,
+        .actions .home-button:focus-visible::after,
+        .actions .home-button.is-activating::before,
+        .actions .home-button.is-activating::after { animation: home-bubbles 850ms ease-out both; }
+        .actions .home-button:hover::after,
+        .actions .home-button:focus-visible::after,
+        .actions .home-button.is-activating::after { animation-delay: 90ms; }
+        .actions .home-button:active { transform: scale(.96); background: #dbeafe; }
+        @keyframes home-bubbles {
+            0% { opacity: 0; transform: translate(-50%, -50%) scale(.25); box-shadow: 0 0 0 0 rgb(59 130 246 / 0%); }
+            20% { opacity: 1; }
+            100% { opacity: 0; transform: translate(-50%, -50%) scale(1.2); box-shadow: -35px -22px 0 -2px rgb(96 165 250 / 72%), -22px 28px 0 -3px rgb(147 197 253 / 82%), 0 -36px 0 -2px rgb(59 130 246 / 65%), 26px -25px 0 -3px rgb(125 211 252 / 85%), 38px 13px 0 -2px rgb(96 165 250 / 72%), 16px 34px 0 -3px rgb(191 219 254 / 95%); }
+        }
         .actions .primary { border-color: #1d4ed8; background: #1d4ed8; color: #fff; }
         body { background: radial-gradient(circle at 12% 5%, #dce8f1 0, transparent 30%), #edf2f6; color: #263648; }
         main { width: min(940px, 100%); padding: 0 clamp(26px, 6vw, 66px) 48px; border-color: #d7e1e9; border-radius: 16px; box-shadow: 0 24px 70px rgb(16 36 58 / 14%); }
@@ -70,6 +91,14 @@
         .skills-list li::before { content: "• "; color: #26818b; font-weight: 700; }
         .actions .primary { border-color: #10243a; background: #10243a; }
         .actions .primary:hover { background: #1d4660; }
+        @media (prefers-reduced-motion: reduce) {
+            .actions .home-button:hover::before,
+            .actions .home-button:hover::after,
+            .actions .home-button:focus-visible::before,
+            .actions .home-button:focus-visible::after,
+            .actions .home-button.is-activating::before,
+            .actions .home-button.is-activating::after { animation: none; }
+        }
         @media (max-width: 560px) {
             body { padding: 14px 10px; }
             main { padding: 0 22px 28px; border-radius: 12px; }
@@ -166,8 +195,18 @@
         </section>
     </main>
     <div class="actions" aria-label="CV actions">
+        <a class="home-button" href="../index.html" aria-label="Return to portfolio home"><span>⌂ Home</span></a>
         <button class="primary" type="button" onclick="window.print()">Print / Save as PDF</button>
         <a href="CURRICULUM%20VITAE.docx" download>Download Word version</a>
     </div>
+    <script>
+        document.querySelector(".home-button").addEventListener("click", (event) => {
+            if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+            event.preventDefault();
+            const homeLink = event.currentTarget;
+            homeLink.classList.add("is-activating");
+            window.setTimeout(() => window.location.assign(homeLink.href), 1000);
+        });
+    </script>
 </body>
 </html>

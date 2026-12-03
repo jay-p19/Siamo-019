@@ -372,9 +372,74 @@ html[data-theme="light"] .nav-menu.active {
     color: white;
 }
 
+.cv-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+    min-height: 52px;
+    border: 1px solid rgba(125,211,252,0.72);
+    background: linear-gradient(135deg, rgba(14,165,233,0.18), rgba(99,102,241,0.14));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.14), 0 8px 24px rgba(2,132,199,0.14);
+    color: #eaf8ff;
+    font-size: 0.92rem;
+    letter-spacing: 0.035em;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.cv-button > .fa-file-lines {
+    color: #7dd3fc;
+    font-size: 1.08rem;
+}
+
+.cv-button .cv-button-external {
+    margin-left: 0.1rem;
+    color: rgba(234,248,255,0.72);
+    font-size: 0.72rem;
+    transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.cv-button:hover,
+.cv-button:focus-visible {
+    border-color: #7dd3fc;
+    background: linear-gradient(135deg, rgba(14,165,233,0.3), rgba(99,102,241,0.24));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.2), 0 12px 30px rgba(2,132,199,0.25);
+    color: #fff;
+}
+
+.cv-button:hover .cv-button-external,
+.cv-button:focus-visible .cv-button-external {
+    transform: translate(2px, -2px);
+    color: #fff;
+}
+
+.cv-button:focus-visible {
+    outline: 3px solid rgba(125,211,252,0.55);
+    outline-offset: 4px;
+}
+
 html[data-theme="light"] .btn-secondary {
     border-color: rgba(44,24,16,0.22);
     color: var(--text-primary);
+}
+
+html[data-theme="light"] .cv-button {
+    border-color: rgba(30,64,175,0.36);
+    background: linear-gradient(135deg, #eff6ff, #f3f0ff);
+    box-shadow: inset 0 1px 0 #fff, 0 8px 22px rgba(30,64,175,0.1);
+    color: #173a72;
+}
+
+html[data-theme="light"] .cv-button > .fa-file-lines { color: #1d4ed8; }
+html[data-theme="light"] .cv-button .cv-button-external { color: #526b91; }
+
+html[data-theme="light"] .cv-button:hover,
+html[data-theme="light"] .cv-button:focus-visible {
+    border-color: #1d4ed8;
+    background: linear-gradient(135deg, #dbeafe, #ede9fe);
+    box-shadow: 0 12px 28px rgba(30,64,175,0.18);
+    color: #102f64;
 }
 
 .btn:hover {
@@ -824,29 +889,114 @@ html[data-theme="light"] .contact-form textarea {
 
 .scroll-to-top {
     position: fixed;
-    bottom: 28px;
-    right: 28px;
-    width: 48px;
-    height: 48px;
-    border-radius: 16px;
-    border: none;
-    background: linear-gradient(135deg, var(--accent), var(--accent-strong));
-    color: white;
+    bottom: 30px;
+    right: 30px;
+    width: 58px;
+    height: 58px;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 50%;
+    background: linear-gradient(145deg, rgba(20,39,59,0.96), rgba(31,53,78,0.96));
+    color: #fff;
     display: grid;
     place-items: center;
     cursor: pointer;
-    box-shadow: 0 16px 30px rgba(59,130,246,0.28);
+    box-shadow: 0 12px 30px rgba(2,8,23,0.3), inset 0 1px 0 rgba(255,255,255,0.15);
     opacity: 0;
     visibility: hidden;
     transform: translateY(10px);
-    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+    transition: opacity 0.28s ease, transform 0.28s ease, visibility 0.28s ease, background 0.25s ease, box-shadow 0.25s ease;
     z-index: 900;
+}
+
+.scroll-to-top::before {
+    position: absolute;
+    inset: -3px;
+    border-radius: inherit;
+    background: conic-gradient(var(--accent) 0%, var(--accent-strong) var(--scroll-progress, 0%), rgba(255,255,255,0.16) var(--scroll-progress, 0%) 100%);
+    content: "";
+    mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1.5px));
+    -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1.5px));
+    pointer-events: none;
+}
+
+.scroll-to-top::after {
+    position: absolute;
+    right: calc(100% + 12px);
+    padding: 7px 10px;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 8px;
+    background: rgba(15,23,42,0.94);
+    color: #f8fafc;
+    content: attr(data-tooltip);
+    font-size: 0.76rem;
+    font-weight: 650;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    opacity: 0;
+    transform: translateX(5px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    pointer-events: none;
+}
+
+.scroll-to-top i {
+    font-size: 1.05rem;
+    transition: transform 0.22s ease;
+}
+
+.scroll-to-top:hover,
+.scroll-to-top:focus-visible {
+    border-color: rgba(255,255,255,0.35);
+    background: linear-gradient(145deg, var(--accent), var(--accent-strong));
+    box-shadow: 0 14px 34px rgba(59,130,246,0.36), inset 0 1px 0 rgba(255,255,255,0.28);
+}
+
+.scroll-to-top:hover i,
+.scroll-to-top:focus-visible i { transform: translateY(-2px); }
+
+.scroll-to-top:hover::after,
+.scroll-to-top:focus-visible::after {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.scroll-to-top:focus-visible {
+    outline: 3px solid rgba(125,211,252,0.55);
+    outline-offset: 5px;
 }
 
 .scroll-to-top.show {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
+}
+
+html[data-theme="light"] .scroll-to-top {
+    border-color: rgba(30,64,175,0.16);
+    background: linear-gradient(145deg, #fff, #eff6ff);
+    color: #1e40af;
+    box-shadow: 0 12px 28px rgba(30,64,175,0.16), inset 0 1px 0 #fff;
+}
+
+html[data-theme="light"] .scroll-to-top::after {
+    border-color: rgba(30,64,175,0.12);
+    background: #10243a;
+    color: #fff;
+}
+
+html[data-theme="light"] .scroll-to-top:hover,
+html[data-theme="light"] .scroll-to-top:focus-visible {
+    background: linear-gradient(145deg, #1d4ed8, #6d28d9);
+    color: #fff;
+}
+
+@media (max-width: 600px) {
+    .scroll-to-top { right: 18px; bottom: 18px; width: 54px; height: 54px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .scroll-to-top,
+    .scroll-to-top::after,
+    .scroll-to-top i { transition-duration: 0.01ms; }
 }
 
 .notification {

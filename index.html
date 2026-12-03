@@ -49,7 +49,11 @@
         <p class="hero-intro">I build dependable IT solutions with a strong focus on networking, system support, and practical software development.</p>
         <div class="cta-buttons">
             <button class="btn btn-primary" type="button" onclick="document.querySelector('#projects').scrollIntoView({behavior: 'smooth'})">Explore Projects</button>
-            <a class="btn btn-secondary" href="documents/cv.html" target="_blank" rel="noopener noreferrer">View My CV</a>
+            <a class="btn btn-secondary cv-button" href="documents/cv.html" target="_blank" rel="noopener noreferrer" aria-label="View my CV in a new tab">
+                <i class="fas fa-file-lines" aria-hidden="true"></i>
+                <span>View My CV</span>
+                <i class="fas fa-arrow-up-right-from-square cv-button-external" aria-hidden="true"></i>
+            </a>
         </div>
     </div>
 </header>
@@ -291,13 +295,6 @@
                     <p><a href="mailto:joshuayeile3@email.com">joshuayeile3@email.com</a></p>
                 </div>
             </div>
-            <div class="contact-item">
-                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
-                <div>
-                    <h3>Location</h3>
-                    <p>Nairobi, Kenya</p>
-                </div>
-            </div>
         </div>
         <form class="contact-form"
               action="https://formsubmit.co/joshuayeile3@gmail.com"
@@ -320,7 +317,11 @@
         </form>
     </div>
     <div class="cv-download">
-        <a href="documents/cv.html" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">View My CV</a>
+        <a href="documents/cv.html" class="btn btn-secondary cv-button" target="_blank" rel="noopener noreferrer" aria-label="View my CV in a new tab">
+            <i class="fas fa-file-lines" aria-hidden="true"></i>
+            <span>View My CV</span>
+            <i class="fas fa-arrow-up-right-from-square cv-button-external" aria-hidden="true"></i>
+        </a>
     </div>
     <div class="social-links" aria-label="Social profiles">
         <a href="https://www.linkedin.com/in/joshua-yeile-50b537268" class="social-icon" title="LinkedIn" target="_blank" rel="noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
@@ -330,7 +331,7 @@
 </section>
 
 
-<button class="scroll-to-top" id="scrollToTop" title="Back to Top" aria-label="Scroll back to top">
+<button class="scroll-to-top" id="scrollToTop" title="Back to Top" aria-label="Scroll back to top" data-tooltip="Back to top">
     <i class="fas fa-arrow-up" aria-hidden="true"></i>
 </button>
 
